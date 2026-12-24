@@ -1,1 +1,68 @@
-this is a style file
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Georgia, serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 960px;
+    border: 2px solid #222222;
+    padding: 24px 16px 36px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 240px;
+    padding: 22px 16px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.circle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background-color: #007bff;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 6px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.4;
+}
