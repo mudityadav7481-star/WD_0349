@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #3a3a3a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Light blue square outer container from the screenshot */
+.outer-frame {
+  width: 380px;
+  background-color: #d4f0f7;
+  padding: 22px 30px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Top dark slate badge */
+.header-badge {
+  background-color: #4f5e7d;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 8px 34px;
+  border-radius: 7px;
+  letter-spacing: 0.3px;
+}
+
+/* White rounded login card */
+.login-card {
+  width: 100%;
+  background-color: #f3fafd;
+  border-radius: 12px;
+  padding: 20px 24px 22px;
+  text-align: center;
+  box-shadow: 0 6px 14px rgba(30, 80, 120, 0.12);
+  border: 1px solid #e1eff5;
+}
+
+/* Blue circular user avatar */
+.avatar {
+  width: 72px;
+  height: 72px;
+  background-color: #4a90ff;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #3b4b5c;
+  margin-bottom: 18px;
+}
+
+/* Input boxes */
+.input-box {
+  display: flex;
+  align-items: center;
+  background-color: #f7fcfe;
+  border: 1.5px solid #cbd9e2;
+  border-radius: 7px;
+  padding: 0 12px;
+  height: 44px;
+  margin-bottom: 14px;
+}
+
+.input-box .icon {
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.input-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+  color: #3b4b5c;
+}
+
+.input-box input::placeholder {
+  color: #7b8c9a;
+  font-weight: 500;
+}
+
+/* Blue Login Button */
+.login-btn {
+  width: 100%;
+  height: 44px;
+  background-color: #4a90ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 2px;
+  transition: background-color 0.2s ease;
+}
+
+.login-btn:hover {
+  background-color: #3377e6;
+}
+
+/* Underlined Forgot Password link */
+.forgot-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 15px;
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.forgot-link:hover {
+  color: #2563eb;
+}
