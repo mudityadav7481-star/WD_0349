@@ -2,80 +2,88 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Arial, sans-serif;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
 body {
   min-height: 100vh;
-  background-color: #3a3a3a;
+  background-color: #dcebf7;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-/* Light blue square outer container from the screenshot */
 .outer-frame {
-  width: 380px;
-  background-color: #d4f0f7;
-  padding: 22px 30px 26px;
+  width: 390px;
+  padding: 20px 26px 26px;
+  background-color: #cde6fa;
+  border-radius: 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 14px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 12px 28px rgba(30, 64, 110, 0.14);
 }
 
-/* Top dark slate badge */
 .header-badge {
-  background-color: #4f5e7d;
+  background-color: #334e68;
   color: #ffffff;
-  font-size: 20px;
-  font-weight: 700;
-  padding: 8px 34px;
-  border-radius: 7px;
-  letter-spacing: 0.3px;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 6px 26px;
+  border-radius: 20px;
+  letter-spacing: 0.4px;
 }
 
-/* White rounded login card */
 .login-card {
   width: 100%;
-  background-color: #f3fafd;
-  border-radius: 12px;
-  padding: 20px 24px 22px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 26px 24px 24px;
   text-align: center;
-  box-shadow: 0 6px 14px rgba(30, 80, 120, 0.12);
-  border: 1px solid #e1eff5;
+  border: 1px solid #d9e8f5;
+  box-shadow: 0 6px 16px rgba(30, 64, 110, 0.08);
 }
 
-/* Blue circular user avatar */
 .avatar {
-  width: 72px;
-  height: 72px;
-  background-color: #4a90ff;
+  width: 68px;
+  height: 68px;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
   border-radius: 50%;
   margin: 0 auto 12px;
   display: flex;
   justify-content: center;
   align-items: center;
+  border: 4px solid #e0efff;
 }
 
 .login-card h2 {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 700;
-  color: #3b4b5c;
-  margin-bottom: 18px;
+  color: #243b53;
 }
 
-/* Input boxes */
+.subtitle {
+  font-size: 13px;
+  color: #627d98;
+  margin: 4px 0 20px;
+}
+
 .input-box {
   display: flex;
   align-items: center;
-  background-color: #f7fcfe;
-  border: 1.5px solid #cbd9e2;
-  border-radius: 7px;
+  background-color: #f8fbfe;
+  border: 1.5px solid #cbd9e6;
+  border-radius: 8px;
   padding: 0 12px;
-  height: 44px;
-  margin-bottom: 14px;
+  height: 43px;
+  margin-bottom: 13px;
+  transition: border-color 0.2s;
+}
+
+.input-box:focus-within {
+  border-color: #2563eb;
+  background-color: #ffffff;
 }
 
 .input-box .icon {
@@ -89,45 +97,57 @@ body {
   border: none;
   outline: none;
   background: transparent;
-  font-size: 16px;
-  color: #3b4b5c;
+  font-size: 14.5px;
+  color: #243b53;
 }
 
 .input-box input::placeholder {
-  color: #7b8c9a;
-  font-weight: 500;
+  color: #829ab1;
 }
 
-/* Blue Login Button */
-.login-btn {
-  width: 100%;
-  height: 44px;
-  background-color: #4a90ff;
-  color: #ffffff;
-  border: none;
-  border-radius: 7px;
-  font-size: 18px;
-  font-weight: 700;
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2px 0 16px;
+  font-size: 13px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #486581;
   cursor: pointer;
-  margin-top: 2px;
-  transition: background-color 0.2s ease;
 }
 
-.login-btn:hover {
-  background-color: #3377e6;
-}
-
-/* Underlined Forgot Password link */
 .forgot-link {
-  display: inline-block;
-  margin-top: 12px;
-  font-size: 15px;
-  color: #3b82f6;
+  color: #2563eb;
+  text-decoration: none;
   font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .forgot-link:hover {
-  color: #2563eb;
+  text-decoration: underline;
+}
+
+.login-btn {
+  width: 100%;
+  height: 43px;
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.login-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.login-btn:active {
+  transform: scale(0.99);
 }
