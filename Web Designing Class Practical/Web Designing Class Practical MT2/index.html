@@ -1,62 +1,59 @@
-
-<link rel="stylesheet" href="styles.css">
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1. Login Page</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Student Login</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <div class="outer-frame">
-    <!-- Top Dark Badge -->
-    <div class="header-badge">1. Login Page</div>
+  <main class="outer-frame">
+    <div class="header-badge">Student Portal</div>
 
-    <!-- Main White Card -->
-    <div class="login-card">
-      <!-- Circular Blue Avatar -->
+    <section class="login-card">
+      <!-- Slightly updated ringed avatar icon -->
       <div class="avatar">
-        <svg viewBox="0 0 24 24" width="44" height="44" fill="#ffffff">
-          <circle cx="12" cy="8" r="3.6"/>
-          <path d="M12 13.2c-3.4 0-6.2 2-6.2 4.5 0 .7.6 1.3 1.3 1.3h9.8c.7 0 1.3-.6 1.3-1.3 0-2.5-2.8-4.5-6.2-4.5z"/>
+        <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/>
         </svg>
       </div>
 
       <h2>Student Login</h2>
+      <p class="subtitle">Sign in to access your account</p>
 
       <form>
-        <!-- Username Field -->
         <div class="input-box">
           <span class="icon">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="#4f5f70">
-              <circle cx="12" cy="7.5" r="4"/>
-              <path d="M12 13c-4 0-7.5 2.2-7.5 5v1.5h15V18c0-2.8-3.5-5-7.5-5z"/>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#5b6d82">
+              <path d="M12 12a4.2 4.2 0 1 0 0-8.4A4.2 4.2 0 0 0 12 12zm0 2.2c-4.2 0-7.6 2.1-7.6 4.8v1h15.2v-1c0-2.7-3.4-4.8-7.6-4.8z"/>
             </svg>
           </span>
-          <input type="text" placeholder="Username" required>
+          <input type="text" placeholder="Roll No. / Username" required>
         </div>
 
-        <!-- Password Field -->
         <div class="input-box">
           <span class="icon">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="#4f5f70">
-              <path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-7-2a2 2 0 1 1 4 0v2h-4V7zm2 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="#5b6d82">
+              <path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2zm-7-2a2 2 0 1 1 4 0v2h-4V7z"/>
             </svg>
           </span>
           <input type="password" placeholder="Password" required>
         </div>
 
-        <!-- Login Button -->
-        <button type="submit" class="login-btn">Login</button>
+        <!-- Added subtle options row -->
+        <div class="form-options">
+          <label class="remember">
+            <input type="checkbox"> Remember me
+          </label>
+          <a href="#" class="forgot-link">Forgot Password?</a>
+        </div>
 
-        <!-- Forgot Password Link -->
-        <a href="#" class="forgot-link">Forgot Password?</a>
+        <button type="submit" class="login-btn">Sign In</button>
       </form>
-    </div>
-  </div>
+    </section>
+  </main>
 
 </body>
 </html>
-
