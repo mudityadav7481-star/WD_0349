@@ -1,1 +1,110 @@
-s,s
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Specs &amp; FAQ | Aether Pods Pro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> Aether</a>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn">&#9776;</label>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="specs.html" class="active">Specs &amp; FAQ</a>
+        <a href="compare.html">Compare</a>
+      </nav>
+      <a href="index.html#order-modal" class="btn btn-sm">Order Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Technical Specifications</h1>
+        <p>Switch tabs below to inspect hardware, battery, and connectivity (zero JavaScript).</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <input type="radio" name="spec-tab" id="tab-audio" class="tab-radio" checked />
+        <input type="radio" name="spec-tab" id="tab-battery" class="tab-radio" />
+        <input type="radio" name="spec-tab" id="tab-connect" class="tab-radio" />
+
+        <div class="tab-labels">
+          <label for="tab-audio" class="tab-label">Audio &amp; ANC</label>
+          <label for="tab-battery" class="tab-label">Battery &amp; Charging</label>
+          <label for="tab-connect" class="tab-label">Connectivity &amp; Build</label>
+        </div>
+
+        <div class="tab-panel panel-audio">
+          <h3>Audio &amp; Noise Cancellation</h3>
+          <ul class="spec-list">
+            <li><span>Driver Size</span><strong>11 mm Titanium Dynamic</strong></li>
+            <li><span>Noise Cancellation</span><strong>48 dB Hybrid ANC</strong></li>
+            <li><span>Microphones</span><strong>6-Mic AI ENC for Calls</strong></li>
+            <li><span>Audio Codecs</span><strong>AAC, SBC, LDAC</strong></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel panel-battery">
+          <h3>Battery &amp; Fast Charging</h3>
+          <ul class="spec-list">
+            <li><span>Total Playback (Case + Buds)</span><strong>Up to 42 Hours</strong></li>
+            <li><span>Single Charge (ANC On)</span><strong>7.5 Hours</strong></li>
+            <li><span>Quick Charge</span><strong>10 min = 3 Hours Playback</strong></li>
+            <li><span>Charging Port</span><strong>USB Type-C</strong></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel panel-connect">
+          <h3>Connectivity &amp; Durability</h3>
+          <ul class="spec-list">
+            <li><span>Bluetooth Version</span><strong>v5.4 (10 m Range)</strong></li>
+            <li><span>Dual Device Pairing</span><strong>Yes (Multipoint)</strong></li>
+            <li><span>Low Latency Mode</span><strong>45 ms Gaming/Video</strong></li>
+            <li><span>Water Resistance</span><strong>IP55 Dust &amp; Sweat</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does it work smoothly with both Windows laptops and Android phones?</summary>
+            <p>Yes, Bluetooth 5.4 multipoint lets you stay paired to both your laptop and phone at the same time.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is covered under warranty?</summary>
+            <p>A 1-year domestic replacement warranty covers manufacturing defects, charging issues, and mic faults.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use a single earbud independently?</summary>
+            <p>Yes, both left and right buds support independent mono mode for calls or long lectures.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Aether Audio. Pure HTML5 &amp; CSS3 Showcase.</p>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="specs.html">Specs &amp; FAQ</a>
+        <a href="compare.html">Compare</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
