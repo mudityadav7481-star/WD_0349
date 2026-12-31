@@ -7,47 +7,40 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <!-- Sticky Navbar -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-dot"></span> Aether
-      </a>
+      <a href="index.html" class="brand"><span class="brand-dot"></span> Aether</a>
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn">&#9776;</label>
       <nav class="nav-links">
-        <a href="#overview">Overview</a>
-        <a href="#specs">Specs</a>
-        <a href="#compare">Compare</a>
+        <a href="index.html" class="active">Overview</a>
+        <a href="specs.html">Specs &amp; FAQ</a>
+        <a href="compare.html">Compare</a>
       </nav>
-      <a href="#buy" class="btn btn-sm">Buy Now</a>
+      <a href="#order-modal" class="btn btn-sm">Order Now</a>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero Section with CSS-Only Color Swatches -->
-    <section id="overview" class="hero">
+  <main>
+    <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-content">
+        <div>
           <span class="badge">New Release • 2026 Edition</span>
           <h1>Silence the chaos.<br /><span class="gradient-text">Hear every detail.</span></h1>
           <p class="hero-subtitle">
-            Engineered with 48 dB hybrid active noise cancellation, 11 mm titanium drivers,
-            and 42 hours of total playback for deep focus sessions.
+            48 dB hybrid active noise cancellation, 11 mm titanium drivers, and 42 hours of playback built for deep focus.
           </p>
 
-          <!-- CSS-Only Radio Controls for Finishes -->
           <div class="variant-picker">
             <p class="variant-label">Finish</p>
             <input type="radio" name="finish" id="finish-black" class="finish-radio" checked />
             <input type="radio" name="finish" id="finish-white" class="finish-radio" />
             <input type="radio" name="finish" id="finish-slate" class="finish-radio" />
-
             <div class="swatches">
               <label for="finish-black" class="swatch swatch-black" title="Obsidian Black"></label>
               <label for="finish-white" class="swatch swatch-white" title="Arctic White"></label>
               <label for="finish-slate" class="swatch swatch-slate" title="Titanium Slate"></label>
             </div>
-
             <div class="finish-names">
               <span class="name-black">Selected: <strong>Obsidian Black</strong></span>
               <span class="name-white">Selected: <strong>Arctic White</strong></span>
@@ -56,172 +49,102 @@
           </div>
 
           <div class="hero-cta">
-            <div class="price-block">
+            <div>
               <span class="price-current">₹2,999</span>
               <span class="price-mrp">₹4,999</span>
             </div>
-            <a href="#buy" class="btn btn-primary">Add to Cart</a>
+            <a href="#order-modal" class="btn btn-primary">Buy Now</a>
+            <a href="specs.html" class="btn btn-outline">Explore Specs</a>
           </div>
         </div>
 
-        <!-- CSS-Styled Product Visual (reacts to radio buttons) -->
         <div class="hero-visual">
           <div class="glow-orb"></div>
           <div class="earbuds-stage">
             <div class="charging-case">
-              <div class="case-lid">
-                <div class="case-seam"></div>
-              </div>
+              <div class="case-lid"><div class="case-seam"></div></div>
               <div class="case-body">
                 <span class="led-indicator"></span>
                 <span class="case-logo">AETHER</span>
               </div>
             </div>
-            <div class="pod pod-left">
-              <div class="pod-tip"></div>
-              <div class="pod-stem"></div>
-            </div>
-            <div class="pod pod-right">
-              <div class="pod-tip"></div>
-              <div class="pod-stem"></div>
-            </div>
+            <div class="pod pod-left"><div class="pod-tip"></div><div class="pod-stem"></div></div>
+            <div class="pod pod-right"><div class="pod-tip"></div><div class="pod-stem"></div></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Bento Grid Specs -->
-    <section id="specs" class="section">
+    <section class="section">
       <div class="container">
         <div class="section-header">
           <h2>Built for focus.</h2>
-          <p>Flagship acoustics and battery endurance without the flagship markup.</p>
+          <p>Tap into flagship acoustics without the flagship markup.</p>
         </div>
-
         <div class="bento-grid">
           <article class="bento-card bento-wide">
             <span class="card-tag">Acoustic Engine</span>
             <h3>48 dB Hybrid ANC</h3>
-            <p>Dual feedforward and feedback microphones neutralize fan hum, hallway chatter, and traffic noise in real time.</p>
-            <div class="anc-bars" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span>
-              <span></span><span></span><span></span><span></span><span></span>
-            </div>
+            <p>Dual feedforward and feedback mics neutralize fan hum, chatter, and traffic noise in real time.</p>
           </article>
-
           <article class="bento-card">
             <span class="card-tag">Battery</span>
             <h3 class="big-stat">42 hrs</h3>
-            <p>Total playback with the USB-C fast charging case. 10 min charge gives 3 hrs listening.</p>
+            <p>Total playback with USB-C fast charging. 10 min charge gives 3 hrs listening.</p>
           </article>
-
-          <article class="bento-card">
-            <span class="card-tag">Drivers</span>
-            <h3 class="big-stat">11 mm</h3>
-            <p>Titanium-coated dynamic drivers tuned for crisp vocals and punchy low-end clarity.</p>
-          </article>
-
           <article class="bento-card">
             <span class="card-tag">Latency</span>
             <h3 class="big-stat">45 ms</h3>
-            <p>Ultra-low latency Bluetooth 5.4 mode for lag-free lectures, calls, and casual gaming.</p>
+            <p>Bluetooth 5.4 low-latency mode for smooth lectures, calls, and gaming.</p>
           </article>
-
           <article class="bento-card bento-wide">
-            <span class="card-tag">Durability & Connectivity</span>
-            <h3>IP55 Sweat & Dust Resistant</h3>
-            <p>Dual-device multipoint pairing lets you switch seamlessly between your laptop and phone with zero manual re-pairing.</p>
-            <div class="pill-row">
-              <span class="pill">Bluetooth 5.4</span>
-              <span class="pill">Dual Pairing</span>
-              <span class="pill">USB-C Fast Charge</span>
-              <span class="pill">6-Mic ENC</span>
-            </div>
+            <span class="card-tag">Multi-device</span>
+            <h3>Seamless Dual Pairing</h3>
+            <p>Stay connected to your laptop and phone simultaneously with automatic audio switching.</p>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Comparison Table -->
-    <section id="compare" class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Compare models.</h2>
-          <p>See how Aether Pods Pro stacks up against the standard edition.</p>
-        </div>
-
-        <div class="table-wrap">
-          <table class="compare-table">
-            <thead>
-              <tr>
-                <th>Feature</th>
-                <th>Aether Pods Lite</th>
-                <th class="highlight-col">Aether Pods Pro</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Active Noise Cancellation</td>
-                <td>30 dB Basic</td>
-                <td class="highlight-col"><strong>48 dB Hybrid ANC</strong></td>
-              </tr>
-              <tr>
-                <td>Driver Size</td>
-                <td>10 mm Dynamic</td>
-                <td class="highlight-col"><strong>11 mm Titanium</strong></td>
-              </tr>
-              <tr>
-                <td>Total Battery Life</td>
-                <td>28 Hours</td>
-                <td class="highlight-col"><strong>42 Hours</strong></td>
-              </tr>
-              <tr>
-                <td>Dual Device Pairing</td>
-                <td>No</td>
-                <td class="highlight-col"><strong>Yes (Multipoint)</strong></td>
-              </tr>
-              <tr>
-                <td>Water Resistance</td>
-                <td>IPX4</td>
-                <td class="highlight-col"><strong>IP55</strong></td>
-              </tr>
-              <tr>
-                <td>Price (INR)</td>
-                <td>₹1,799</td>
-                <td class="highlight-col"><strong>₹2,999</strong></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bottom Purchase Bar -->
-    <section id="buy" class="cta-section">
-      <div class="container cta-box">
-        <div>
-          <h3>Ready to tune out the noise?</h3>
-          <p>Free delivery across India • 1-year warranty • 7-day easy replacement</p>
-        </div>
-        <div class="cta-actions">
-          <span class="price-current">₹2,999</span>
-          <a href="#overview" class="btn btn-primary">Order Now</a>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Pure CSS Order Modal (:target) -->
+  <div class="modal-backdrop" id="order-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Reserve Aether Pods Pro</h3>
+        <a href="#" class="modal-close" aria-label="Close">&times;</a>
+      </div>
+      <form class="order-form" action="#order-success">
+        <div>
+          <label for="buyer-name">Full Name</label>
+          <input type="text" id="buyer-name" placeholder="Enter your name" required />
+        </div>
+        <div>
+          <label for="buyer-email">Email</label>
+          <input type="email" id="buyer-email" placeholder="you@example.com" required />
+        </div>
+        <div>
+          <label for="buyer-finish">Preferred Finish</label>
+          <select id="buyer-finish">
+            <option>Obsidian Black — ₹2,999</option>
+            <option>Arctic White — ₹2,999</option>
+            <option>Titanium Slate — ₹2,999</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Order</button>
+      </form>
+    </div>
+  </div>
+
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© 2026 Aether Audio. Concept product showcase built with pure HTML5 & CSS3.</p>
+      <p>© 2026 Aether Audio. Pure HTML5 &amp; CSS3 Showcase.</p>
       <div class="footer-links">
-        <a href="#overview">Top</a>
-        <a href="#specs">Specs</a>
-        <a href="#compare">Compare</a>
+        <a href="index.html">Overview</a>
+        <a href="specs.html">Specs &amp; FAQ</a>
+        <a href="compare.html">Compare</a>
       </div>
     </div>
   </footer>
-
 </body>
 </html>
-
